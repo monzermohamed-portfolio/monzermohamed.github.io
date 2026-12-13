@@ -1,1 +1,1 @@
-// Static portfolio; no trackers, remote dependencies or client-side data collection.
+// Retained for compatibility with the previous release. No scripts are required by the portfolio.
