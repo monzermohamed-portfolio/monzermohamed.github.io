@@ -3,3 +3,18 @@
 
 /* Compact employer-first masthead */
 .topline{padding:12px 0}.monogram{width:32px;height:32px}.intro{grid-template-columns:1.25fr 1fr;gap:30px;padding:21px 0 24px;align-items:center}.intro h1{font-size:clamp(36px,4vw,54px);letter-spacing:-1.9px}.role-line{font-size:19px;color:#d1deed;margin-top:7px;font-weight:500;line-height:1.35}.identity-summary{max-width:330px;font-size:14px!important;line-height:1.55}.work-head{margin:20px 0 14px}.work-head h2{font-size:25px}.index-grid a{padding-top:12px;padding-bottom:12px}@media(max-width:800px){.intro{grid-template-columns:1fr;gap:13px;padding:19px 0}.identity{padding-top:10px}.identity-summary{max-width:none;font-size:12px!important}.role-line{font-size:17px}.tools{margin-top:5px}}@media(max-width:480px){.topline{padding:10px 0}.brand{font-size:9px}.edition{font-size:8px}.intro h1{font-size:38px;letter-spacing:-1.4px}.intro .eyebrow{font-size:9px;letter-spacing:1px}.work-head h2{font-size:23px}.index-grid a{padding:10px 6px}.role-line{font-size:16px}}
+
+/* V4 — Master CV alignment; retain the existing navy visual system. */
+.index-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.index-grid strong{overflow-wrap:anywhere}
+.identity-summary{max-width:420px}
+.tools{flex-wrap:wrap}
+.gold-image img{aspect-ratio:1920/1200;object-fit:contain}
+.gold-caption{align-items:start}
+.gold-caption span:last-child{white-space:normal;text-align:right}
+.analysis>p.privacy-note{margin-top:10px;margin-bottom:0;font-size:11px;line-height:1.5;color:var(--muted)}
+.metric strong.negative{color:#A63D43}
+.metric strong.positive{color:#28766D}
+@media(max-width:1050px) and (min-width:801px){.index-grid a{gap:6px;padding-inline:7px}.index-grid strong{font-size:12px}.index-grid b{display:none}}
+@media(max-width:800px){.index-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.index-grid a:nth-child(3){border-bottom:1px solid var(--line)}.index-grid a:nth-child(4){border-right:0}.index-grid a:last-child{grid-column:1/-1;padding-left:0;border-bottom:0}.gold-caption{font-size:10px}}
+@media(max-width:480px){.tools span{font-size:9px;padding:4px 7px}.gold-caption{flex-wrap:wrap}.gold-caption span:last-child{text-align:left}}
